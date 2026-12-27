@@ -3,8 +3,8 @@ class Hbkit < Formula
 
   desc "Recover files from Synology Hyper Backup (.hbk) archives"
   homepage "https://github.com/YordiLorenzo/hbkit"
-  url "https://files.pythonhosted.org/packages/23/d2/dd785268a07f90387d65446e3a047a68414c53a405aced927d45babd5017/hbkit-0.5.3.tar.gz"
-  sha256 "aa0f1b59728404820d025794ec039d081b2f7bd7c50250acf62a327c02b31cac"
+  url "https://files.pythonhosted.org/packages/d9/b2/f2e11ec7cda367388a7af9114c823f7a01869a47a96e2e4c80a5298b05b0/hbkit-0.5.4.tar.gz"
+  sha256 "d375f95373346ca93ae863c3c86f69b2f746ab3e4b291525aa2241c92789a1af"
   license "MIT"
   head "https://github.com/YordiLorenzo/hbkit.git", branch: "main"
 
